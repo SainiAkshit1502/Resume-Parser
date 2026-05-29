@@ -1,0 +1,11 @@
+nltk
+scikit-learn
+pandas
+numpy
+joblib
+pymupdf
+python-docx
+matplotlib
+seaborn
+wordcloud
+streamlit

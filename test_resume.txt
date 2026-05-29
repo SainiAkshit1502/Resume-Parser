@@ -1,0 +1,24 @@
+John Doe
+Software Engineer & Machine Learning Enthusiast
+Email: john.doe@email.com | GitHub: github.com/johndoe
+
+Summary:
+Experienced Software Developer with a strong foundation in Python, web development, and machine learning. Proven track record of building scalable web applications and deploying predictive models to production.
+
+Skills:
+- Languages: Python, JavaScript, SQL, HTML, CSS
+- Frameworks: Django, Flask, FastAPI, React, Node.js
+- Databases: PostgreSQL, MongoDB, Redis
+- ML/AI: Scikit-learn, TensorFlow, Keras, Pandas, NumPy, NLP (NLTK, SpaCy)
+- Tools: Git, Docker, AWS, Linux
+
+Experience:
+Backend Engineer | Tech Solutions Inc. | 2024 - Present
+- Designed and built RESTful APIs using Django and FastAPI, reducing latency by 20%.
+- Integrated machine learning models for user recommendation and search relevance.
+- Managed PostgreSQL databases, optimizing queries and schemas.
+
+Machine Learning Developer Intern | Data Analytics Corp | 2023 - 2024
+- Processed large datasets using Pandas and NumPy.
+- Trained and evaluated classification and regression models using scikit-learn.
+- Performed text pre-processing and sentiment analysis on customer reviews using NLTK.

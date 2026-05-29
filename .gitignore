@@ -1,0 +1,36 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache and temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Data files (large datasets generated/used during train/eval)
+resume_data.csv
+processed_resumes.csv
+clustered_resumes.csv
+
+# Saved ML Models 
+tfidf_model.pkl
+kmeans_model.pkl
+cluster_labels.pkl
+
+# Generated plots and summaries
+cluster_plot.png
+evaluation_plot.png
+cluster_summary.txt
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE configuration
+.vscode/
+.idea/
